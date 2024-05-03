@@ -1,0 +1,255 @@
+# Lukey Modlist!
+- Better Clouds
+- NBT Autocomplete
+- Hearth & Home
+- Delightful Creators
+- Mod Menu
+- Create: Dreams & Desires
+- Drippy Loading Screen
+- Global Packs
+- Visual Workbench
+- Fusion
+- Moonlight
+- Indium
+- NetherPortalFix
+- Macaw's Furniture
+- Xaero's Minimap
+- YUNG's Better Dungeons
+- BetterCommandBlockUI
+- Lithium
+- Distinguished Potions
+- Create: Steam 'n' Rails
+- MC Dungeons: Enchanting
+- Make Bubbles Pop Mod
+- More Culling
+- Status Effect Bars
+- Just Hammers
+- No Telemetry
+- Cull Leaves
+- Konkrete
+- 3d-Skin-Layers
+- More Chat History
+- Right Click Harvest
+- Redirector
+- Templates 2
+- BetterCompatibilityChecker
+- ImmediatelyFast
+- Overflowing Bars
+- Catalogue
+- Compressed Blocks
+- YUNG's Better Strongholds
+- BotanyTrees
+- BeamPass Mod
+- Explosive Enhancement
+- Animatica
+- Packet Fixer
+- Polymorphic Energistics
+- SuperMartijn642's Config Lib
+- Simple Voice Chat
+- Controlling For Fabric
+- Farmer's Delight
+- Cull Less Leaves
+- Fabric Language Kotlin
+- YUNG's API
+- More Delight
+- CC: Tweaked
+- Athena
+- Architectury
+- Illager Invasion
+- Effect Descriptions
+- ${name}
+- Zoomify
+- Dynamic FPS
+- Fast IP Ping
+- [Let's Do] Candlelight
+- Entity Model Features
+- Supplementaries
+- YUNG's Better Witch Huts
+- Macaw's Paths and Pavings
+- FerriteCore
+- Create: Trimmed
+- Lithostitched
+- Casualness Delight Fabric
+- KleeSlabs
+- When Dungeons Arise
+- Roughly Enough Items
+- Sodium Extra
+- Twigs
+- Better Third Person
+- TimeControl
+- Easy Anvils
+- Handcrafted
+- Balm
+- Draggable Lists
+- Falling Leaves
+- Puzzles Lib
+- Durability Tooltip
+- Trinkets
+- CIT Resewn
+- Dynamic Crosshair
+- Universal Graves
+- ShulkerPlus
+- Extended Drawers
+- OptiGUI
+- No Chat Reports
+- Xaero's World Map
+- Trash Cans
+- Convenient Decor
+- Bookshelf
+- Mineblock's Repeated Utilities
+- Chipped
+- ClickThrough
+- Better Advancements
+- Moog's Nether Structures
+- Kaffee's Dual Ride
+- Inventory Sorter
+- Applied Energistics 2
+- [Let's Do] Brewery
+- Pick Up Notifier
+- CC:C Bridge
+- LambDynamicLights
+- Reacharound
+- Connectible Chains
+- Remove Terralith Intro Message
+- Villages&Pillages
+- Explorify
+- [Let's Do] Vinery
+- Moog's End Structures
+- Crops Love Rain
+- Every Compat
+- ModernKeyBinding
+- Sodium
+- Better Archeology
+- Universal Bone Meal
+- Create: Food
+- ChoiceTheorem's Overhauled Village
+- Shulker Box Tooltip
+- Item Collectors
+- Forge Config API Port
+- Double Doors
+- Create Diesel Generators
+- Iceberg
+- BotanyPots
+- Moog's Voyager Structures
+- Mindful Darkness
+- Fast Paintings
+- BetterCompatibilityChecker
+- Reese's Sodium Options
+- Disable Custom Worlds Advice
+- YUNG's Better Jungle Temples
+- Lootr
+- SuperMartijn642's Core Lib
+- Sounds
+- AntiGhost
+- Better Statistics Screen
+- Held Item Info
+- Language Reload
+- Dramatic Doors
+- Culinary Construct
+- YUNG's Better Nether Fortresses
+- Terralith
+- CustomSkinLoader
+- Better Ping Display
+- NotEnoughAnimations
+- Balm
+- Create: Interiors
+- EnchantmentDescriptions
+- Nicer Skies
+- DashLoader
+- FDRF - Delightful Creators Recipe Fix
+- Resourceful Lib
+- Gamma Utils
+- Stackables
+- InvView
+- FancyMenu
+- YUNG's Better Mineshafts
+- No See, No tick
+- Highlighter
+- Mouse Tweaks
+- Exordium
+- Dungeon Difficulty
+- Iris
+- Repurposed Structures
+- Sophisticated Backpacks
+- Sound Physics Remastered
+- Collective
+- Jade
+- [Let's Do] API
+- MixinTrace
+- BetterF3
+- Searchables
+- Create
+- Hearths
+- Continuity
+- Cultural Delights Fabric
+- Tectonic
+- AudioPlayer
+- Sophisticated Core
+- Simple Voice Chat
+- LazyDFU
+- JamLib
+- AdvancementInfo
+- DarkTimer - Clear Entity Lag
+- Eating Animation
+- Jade Addons
+- Custom Biome Saplings
+- RangedWeaponAPI
+- Chat Heads
+- Polymorph
+- Skin Restorer
+- No Fog
+- Vanish
+- Better Mount HUD
+- Elytra Slot
+- Recipe Book Delight
+- OnlyExcavators
+- Prism
+- Clumps
+- AppleSkin
+- Create Jetpack
+- Enhanced Block Entities
+- Item Borders
+- Create Enchantment Industry
+- EntityCulling-Fabric
+- Rechiseled: Create
+- ModernFix
+- Stack Refill
+- Easy Magic
+- Farmer's Delight
+- YUNG's Better Desert Temples
+- Melody
+- Cloth Config v11
+- MidnightLib
+- Plenty Of Armors
+- Another Furniture
+- Ocean's Delight
+- Brewin And Chewin
+- More Fossils
+- Expanded Delight
+- Macaw's Doors
+- Cherished Worlds
+- Cut Through
+- Macaw's Trapdoors
+- Amendments
+- ChatAnimation
+- Create Deco
+- Dynamic Crosshair Compat
+- Fabric API
+- Get It Together, Drops!
+- Villagers Plus
+- Create: Structures
+- Memory Leak Fix
+- ShutUpMojang
+- Seamless Loading Screen
+- Rechiseled
+- XaeroPlus
+- Wakes
+- YUNG's Better Ocean Monuments
+- Crate Delight
+- Capes
+- AE2WTLib
+- Blur (Fabric)
+- Beautify
+- Carry On
+- Entity Texture Features
+- Blockus
